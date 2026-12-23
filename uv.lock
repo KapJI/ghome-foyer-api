@@ -72,16 +72,16 @@ wheels = [
 
 [[package]]
 name = "dprint-py"
-version = "0.66.3.0"
+version = "0.67.1.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/01/e0/1b995c9138937d7598c3a549b6b469b25e0c2523b927ff042825e9b9f563/dprint_py-0.66.3.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:258b2519663768e5ce1b8bf81328f8364e9bed9c75426e0e29c18be6d32d5fed", size = 34635826, upload-time = "2026-12-08T19:10:09.626Z" },
-    { url = "https://files.pythonhosted.org/packages/cc/73/a58db374be9c6c80ed473097f474b2e13d278bdefc4fdb094752c3d385bc/dprint_py-0.66.3.0-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:7d91b435f63fd640f710f55f1a5e13f76ea929c6f0b8f8215934010dd17d6bae", size = 38791919, upload-time = "2026-12-08T19:10:14.62Z" },
-    { url = "https://files.pythonhosted.org/packages/8e/6b/1731ffb0859d495c93bfabae680726782f3c74dde0f30361c48e0ced1c36/dprint_py-0.66.3.0-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:6e4a0a2d581334a29c22e09b9d302f15f202fd215fe3d3ff4fe5cba05d3a2787", size = 25887023, upload-time = "2026-12-08T19:10:19.044Z" },
-    { url = "https://files.pythonhosted.org/packages/99/3f/857cb03e414ba97c029ca619834a15584d3d7d7d18679c460631310ff3d8/dprint_py-0.66.3.0-py3-none-manylinux_2_17_x86_64.musllinux_1_1_x86_64.whl", hash = "sha256:3a66a2340ba1c2074e5db136f77e986bd9fed923a11df3f0d363931af468d888", size = 42903441, upload-time = "2026-12-08T19:10:23.878Z" },
-    { url = "https://files.pythonhosted.org/packages/1a/c4/eb3c72b8d94b82152960ce8d33be7a625d4d02572e5ffc61638c98ccf9e0/dprint_py-0.66.3.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:4fe041c1c162cdbdbe59ed397aa951162ff3ecd45c626e9595eb8b194dc17f71", size = 31651782, upload-time = "2026-12-08T19:10:28.167Z" },
-    { url = "https://files.pythonhosted.org/packages/4b/54/8c6d5a596d4d8f8bbd68a7e80b8e2b8b39575133f727e16c3e258a71c4b6/dprint_py-0.66.3.0-py3-none-win_amd64.whl", hash = "sha256:229e6b9d224267901a40763810036ed294a3c6c684af22d9422c0687779851b2", size = 35711637, upload-time = "2026-12-08T19:10:32.569Z" },
-    { url = "https://files.pythonhosted.org/packages/4f/c6/48ed0f8260150f5194b509046d5988fcf45dbd1c319686a23d91312b9348/dprint_py-0.66.3.0-py3-none-win_arm64.whl", hash = "sha256:34407f5af31a29fe0ae277aeb43210b286ca81079adbb4df408d551e5b377ce9", size = 27631253, upload-time = "2026-12-08T19:10:36.776Z" },
+    { url = "https://files.pythonhosted.org/packages/25/96/a2c9049708316d7ccc71ce49b76634c42b7b6451bd22dc8e140e2e7bd7d3/dprint_py-0.67.1.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:d9b4426ebbb7112753310847f3b61718bb7cb56e12e2119e28fa66465ec2f42d", size = 34799186, upload-time = "2026-12-13T03:31:57.057Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/2c/c6301a362248ac04b69e794b5b69ffc726d6aafa7b5be8d5091b76f045cb/dprint_py-0.67.1.0-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:22acc2979c5144a321381c3ce24105e5638b18a8afe66fa58f56554b054fe518", size = 38958223, upload-time = "2026-12-13T03:32:00.024Z" },
+    { url = "https://files.pythonhosted.org/packages/37/b1/8dca078ca92eb6d50b1563195bb21a35cf5dec04c1488c5f345cfb0b1c90/dprint_py-0.67.1.0-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:bb5533b0af36240d80f16b0d8b2a15ac82e9bd09fe8850928f6448f76de2c638", size = 26029223, upload-time = "2026-12-13T03:32:02.639Z" },
+    { url = "https://files.pythonhosted.org/packages/35/2d/91e0c5ffa9d2a8eb6382b101ec16884d12cab4a26f05ee3c85d31e95968d/dprint_py-0.67.1.0-py3-none-manylinux_2_17_x86_64.musllinux_1_1_x86_64.whl", hash = "sha256:42920ccac0e2a2ff192e0f7a9b01a377e4a50cf412423c4cbb4536bb2a20f48a", size = 43038857, upload-time = "2026-12-13T03:32:05.528Z" },
+    { url = "https://files.pythonhosted.org/packages/94/9b/3f4c8304cc52717acf7caf13abdf1afe49945338cf7ec48f03a6ef21cad8/dprint_py-0.67.1.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:6b6818ba4dd0ed1e0ddd0aa4df6b1fe8a493c3456bad98ec0d183bd891cd8b38", size = 31780022, upload-time = "2026-12-13T03:32:08.359Z" },
+    { url = "https://files.pythonhosted.org/packages/41/90/a456be21e7700c4d00ab54f38d925e52d99e2a682fc177dd15f23a3556c8/dprint_py-0.67.1.0-py3-none-win_amd64.whl", hash = "sha256:c9332530add66ae52851af1b5e94d91bede7edb4de8b81f4a95242206cb41803", size = 35950741, upload-time = "2026-12-13T03:32:11.208Z" },
+    { url = "https://files.pythonhosted.org/packages/50/15/1edc449cf24052fea4868172bff62c27019fe78fdcf6e4d58902398febec/dprint_py-0.67.1.0-py3-none-win_arm64.whl", hash = "sha256:2943f7a32dd91954d9cc23fdeb3e51e662f3590f2702b372de1b055c379d7b61", size = 27791509, upload-time = "2026-12-13T03:32:14.27Z" },
 ]
 
 [[package]]
